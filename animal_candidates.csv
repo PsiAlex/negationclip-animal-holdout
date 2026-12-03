@@ -1,0 +1,85 @@
+index,image,phrase,matched,KEEP? (y/n)
+6,COCO_train2014_000000524991.jpg,a zebra not eating grass,zebra,y
+10,COCO_train2014_000000221889.jpg,elephant on the left not directly facing camera,elephant,y
+14,COCO_train2014_000000313206.jpg,the zebra on the right with no stripes on its legs,zebra,y
+16,COCO_train2014_000000091784.jpg,the giraffe whose head does not go above the tree,giraffe,y
+17,COCO_train2014_000000556162.jpg,"a child not wearing glasses , holding a bear with a red shirt",bear,n (refers to child)
+21,COCO_train2014_000000535860.jpg,a giraffe that is behind another giraffe and not under a tree,giraffe,y
+22,COCO_train2014_000000346950.jpg,boy with white bear and no hat,bear,n (refers to boy)
+29,COCO_train2014_000000012495.jpg,a zebra with its head not visible but much of its body able to be seen,zebra,y
+33,COCO_train2014_000000514213.jpg,the third sheep whose head is not visible,sheep,y
+45,COCO_train2014_000000435272.jpg,the cow whose only body is seen not mouth,cow,y
+53,COCO_train2014_000000144519.jpg,"a sheep who ' s head is not visible , standing next to three other sheep",sheep,y
+59,COCO_train2014_000000515401.jpg,suitcase that does not have a cat on it,cat,n (refer to suitcase)
+60,COCO_train2014_000000344817.jpg,a zebra with his neck up but head not visible,zebra,y
+62,COCO_train2014_000000181697.jpg,a zebra eating grass not hanging it ' s head over a log,zebra,y
+67,COCO_train2014_000000077014.jpg,a lonely elephant not interacting with others,elephant,y
+68,COCO_train2014_000000028976.jpg,a giraffe that is not eating,giraffe,y
+76,COCO_train2014_000000276951.jpg,the cow whose head is not visible,cow,y
+78,COCO_train2014_000000402770.jpg,"a grey and white bear , without a party hat",bear,check (party hat)
+87,COCO_train2014_000000165232.jpg,horse on the left side is not looking towards the camera,horse,y
+89,COCO_train2014_000000565144.jpg,"side of sheep , no head shown",sheep,y
+93,COCO_train2014_000000028069.jpg,"a giraffe standing in between two trees , whose hind legs not visible",giraffe,y
+102,COCO_train2014_000000358083.jpg,cat on toliet not reflection,cat,y
+115,COCO_train2014_000000433366.jpg,the cat not using the bed,cat,y
+116,COCO_train2014_000000363488.jpg,"the giraffe who is standing tall and looking forward , not eating",giraffe,y
+117,COCO_train2014_000000482912.jpg,a boat next to a brick wall without a dog on it,dog,n (refer to boat)
+125,COCO_train2014_000000100253.jpg,an elephant at the front end of a line of elephants next to an elephant with no rider,elephant,y
+126,COCO_train2014_000000186000.jpg,a empty portion of the seat of a bench with no dogs touching it,dog,n (refer to seat)
+129,COCO_train2014_000000287651.jpg,a giraffe whose head is not visible,giraffe,y
+137,COCO_train2014_000000292271.jpg,the zebra eating grass on the right that is not next to any animals,zebra,y
+161,COCO_train2014_000000497103.jpg,cat not sleeping,cat,y
+162,COCO_train2014_000000101697.jpg,the closest chair to a green and yellow bird that the bird is not touching,bird,n (refer to chair)
+165,COCO_train2014_000000184914.jpg,giraffe not interested in the people nearby,giraffe,y
+167,COCO_train2014_000000568788.jpg,a dog without a collar eating,dog,y
+181,COCO_train2014_000000546261.jpg,the man smiling and not looking at the dog,dog,n (refer to man)
+187,COCO_train2014_000000118780.jpg,the cow whose face is not visible,cow,y
+188,COCO_train2014_000000059691.jpg,"a person whose head can not be seen , sitting on top of a painted elephant",elephant,n (refer to person)
+197,COCO_train2014_000000306837.jpg,zebra standing on the left corner without eating grass,zebra,y
+198,COCO_train2014_000000306837.jpg,zebra whose head is not facing down,zebra,y
+206,COCO_train2014_000000576128.jpg,an elephant that is not in the water,elephant,y
+211,COCO_train2014_000000329993.jpg,a blurry bird that is not fully visible,bird,y
+212,COCO_train2014_000000329993.jpg,a blurry bird that is not fully visible,bird,y
+214,COCO_train2014_000000235646.jpg,the giraffe whose head is not visible,giraffe,y
+217,COCO_train2014_000000286083.jpg,"the side of a cow , including its ear but not its face , standing next to another cow",cow,y
+223,COCO_train2014_000000478717.jpg,a chair cushion without bird droppings on it,bird,n (refer to cushion)
+234,COCO_train2014_000000286793.jpg,the horse that is not eating the grass,horse,y
+235,COCO_train2014_000000286793.jpg,the horse that is not currently grazing,horse,y
+242,COCO_train2014_000000371406.jpg,the last cow which is not heading his head out,cow,y
+244,COCO_train2014_000000562745.jpg,the giraffe whose body is not visible,giraffe,y
+252,COCO_train2014_000000494285.jpg,"the cat , not the reflection of the cat",cat,y
+253,COCO_train2014_000000494285.jpg,cat thats not in mirror,cat,y
+259,COCO_train2014_000000244300.jpg,the cow not facing the camera,cow,y
+261,COCO_train2014_000000387933.jpg,"the real dog , not the reflection",dog,y
+267,COCO_train2014_000000150360.jpg,the zebra that is standing on grass not drinking or eating,zebra,y
+273,COCO_train2014_000000344724.jpg,the top of a brown horse with no mane,horse,y
+281,COCO_train2014_000000264358.jpg,a person posing in front of a hotdog cutout that does not have top dogs visible on it,dog,n (refer to person)
+291,COCO_train2014_000000311726.jpg,a wooden horse in the middle but not on the driver ' s side,horse,check (wooden horse)
+292,COCO_train2014_000000215315.jpg,the rear two legs of an elephant without the tail showing,elephant,y
+304,COCO_train2014_000000498922.jpg,a brown cow with no spots,cow,y
+305,COCO_train2014_000000020355.jpg,elephant not on a leash,elephant,y
+316,COCO_train2014_000000438200.jpg,a sheep without a red marking straggles along at the back of his flock,sheep,y
+318,COCO_train2014_000000288852.jpg,the smaller elephant that does not have anyone riding in the basket,elephant,y
+324,COCO_train2014_000000106051.jpg,a brown horse without a bridle,horse,y
+327,COCO_train2014_000000231381.jpg,bear not facing camera,bear,y
+328,COCO_train2014_000000160968.jpg,a horse whose head is not visible,horse,y
+330,COCO_train2014_000000083005.jpg,a horse without a rideer,horse,y
+337,COCO_train2014_000000370986.jpg,the elephant with both feet on the ground and not in the water,elephant,y
+338,COCO_train2014_000000049878.jpg,a large bear holding a sword with no head,bear,check (bear)
+348,COCO_train2014_000000546261.jpg,a black dog with it ' s head not touching the person ' s shoulder,dog,y
+351,COCO_train2014_000000182454.jpg,a horse behind the fence not being ridden,horse,y
+354,COCO_train2014_000000269462.jpg,the horse without white front legs,horse,y
+356,COCO_train2014_000000493570.jpg,the horse on the left who is not getting sprayed by water,horse,y
+358,COCO_train2014_000000276666.jpg,a giraffe with tan spots that is not trying to eat anything,giraffe,y
+368,COCO_train2014_000000127214.jpg,the elephant with no tusks whose face is seen,elephant,y
+374,COCO_train2014_000000069777.jpg,"a sheep amidst 4 sheep that is not grazing , but has his head up",sheep,y
+384,COCO_train2014_000000051835.jpg,an elephant with a broken tusk standing near two other elephants whose tusks are not broken,elephant,y
+389,COCO_train2014_000000011495.jpg,"the bird , not it ' s reflection",bird,y
+390,COCO_train2014_000000099191.jpg,a bird that does not have its beak open,bird,y
+402,COCO_train2014_000000534347.jpg,an orange cat that is not looking at the camera,cat,y
+404,COCO_train2014_000000439303.jpg,brown bear with no clothes,bear,check (clothes)
+412,COCO_train2014_000000127729.jpg,elephant which has no one holding it ' s tusks,elephant,y
+419,COCO_train2014_000000175781.jpg,the bear that is not entirely in the picture,bear,y
+430,COCO_train2014_000000231414.jpg,a white dog that is not wearing a sweater,dog,y
+432,COCO_train2014_000000431297.jpg,the giraffe who ' s nose is not visible,giraffe,y
+433,COCO_train2014_000000431297.jpg,"a giraffe head only , no body showing",giraffe,y

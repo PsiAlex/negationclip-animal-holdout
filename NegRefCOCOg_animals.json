@@ -1,0 +1,1682 @@
+[
+ {
+  "image": "COCO_train2014_000000524991.jpg",
+  "phrase": "a zebra not eating grass",
+  "ref_bbox": [
+   300.88,
+   0,
+   339.12,
+   503
+  ],
+  "bbox_list": [
+   [
+    300.88,
+    0,
+    339.12,
+    503
+   ],
+   [
+    0,
+    0,
+    433.62,
+    503
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000221889.jpg",
+  "phrase": "elephant on the left not directly facing camera",
+  "ref_bbox": [
+   222.59,
+   0,
+   417.40999999999997,
+   426
+  ],
+  "bbox_list": [
+   [
+    222.59,
+    0,
+    417.40999999999997,
+    426
+   ],
+   [
+    5.77000000000001,
+    0,
+    325.23,
+    426
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000313206.jpg",
+  "phrase": "the zebra on the right with no stripes on its legs",
+  "ref_bbox": [
+   363.78,
+   0,
+   276.22,
+   456
+  ],
+  "bbox_list": [
+   [
+    363.78,
+    0,
+    276.22,
+    456
+   ],
+   [
+    0,
+    0,
+    398.49,
+    220.15
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000091784.jpg",
+  "phrase": "the giraffe whose head does not go above the tree",
+  "ref_bbox": [
+   44.879999999999995,
+   0,
+   301.63,
+   425
+  ],
+  "bbox_list": [
+   [
+    44.879999999999995,
+    0,
+    301.63,
+    425
+   ],
+   [
+    293.2,
+    0,
+    317.49000000000007,
+    425
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000535860.jpg",
+  "phrase": "a giraffe that is behind another giraffe and not under a tree",
+  "ref_bbox": [
+   258.65,
+   59.48999999999998,
+   373.47,
+   414.44999999999993
+  ],
+  "bbox_list": [
+   [
+    258.65,
+    59.48999999999998,
+    373.47,
+    414.44999999999993
+   ],
+   [
+    0,
+    128.93,
+    333.46,
+    305.37
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000012495.jpg",
+  "phrase": "a zebra with its head not visible but much of its body able to be seen",
+  "ref_bbox": [
+   0,
+   0,
+   425.0,
+   425
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    425.0,
+    425
+   ],
+   [
+    422.13,
+    0,
+    217.87,
+    377.9
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000514213.jpg",
+  "phrase": "the third sheep whose head is not visible",
+  "ref_bbox": [
+   267.01,
+   116.14999999999998,
+   217.99,
+   523.85
+  ],
+  "bbox_list": [
+   [
+    267.01,
+    116.14999999999998,
+    217.99,
+    523.85
+   ],
+   [
+    0,
+    243.7,
+    363.72,
+    342.71999999999997
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000435272.jpg",
+  "phrase": "the cow whose only body is seen not mouth",
+  "ref_bbox": [
+   0,
+   0,
+   249.77,
+   427
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    249.77,
+    427
+   ],
+   [
+    170.04,
+    0,
+    469.96000000000004,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000144519.jpg",
+  "phrase": "a sheep who ' s head is not visible , standing next to three other sheep",
+  "ref_bbox": [
+   0,
+   0,
+   361.61,
+   404
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    361.61,
+    404
+   ],
+   [
+    215.46999999999997,
+    0,
+    424.53000000000003,
+    404
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000344817.jpg",
+  "phrase": "a zebra with his neck up but head not visible",
+  "ref_bbox": [
+   0,
+   0,
+   385.02,
+   379
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    385.02,
+    379
+   ],
+   [
+    239.32,
+    77.35,
+    400.68,
+    301.65
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000181697.jpg",
+  "phrase": "a zebra eating grass not hanging it ' s head over a log",
+  "ref_bbox": [
+   0,
+   0,
+   428.22,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    428.22,
+    480
+   ],
+   [
+    319.28,
+    0,
+    320.72,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000077014.jpg",
+  "phrase": "a lonely elephant not interacting with others",
+  "ref_bbox": [
+   0,
+   0,
+   236.35,
+   426
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    236.35,
+    426
+   ],
+   [
+    217.31,
+    0,
+    422.69,
+    426
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000028976.jpg",
+  "phrase": "a giraffe that is not eating",
+  "ref_bbox": [
+   0,
+   0,
+   274.6,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    274.6,
+    480
+   ],
+   [
+    247.72000000000003,
+    0,
+    392.28,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000276951.jpg",
+  "phrase": "the cow whose head is not visible",
+  "ref_bbox": [
+   0,
+   68.38,
+   312.82,
+   443.62
+  ],
+  "bbox_list": [
+   [
+    0,
+    68.38,
+    312.82,
+    443.62
+   ],
+   [
+    176.4,
+    77.1,
+    409.26,
+    410.3399999999999
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000165232.jpg",
+  "phrase": "horse on the left side is not looking towards the camera",
+  "ref_bbox": [
+   0,
+   0,
+   354.46,
+   427
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    354.46,
+    427
+   ],
+   [
+    303.56,
+    0,
+    336.44,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000565144.jpg",
+  "phrase": "side of sheep , no head shown",
+  "ref_bbox": [
+   0,
+   0,
+   259.54,
+   534
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    259.54,
+    534
+   ],
+   [
+    418.85999999999996,
+    0,
+    221.14000000000004,
+    534
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000028069.jpg",
+  "phrase": "a giraffe standing in between two trees , whose hind legs not visible",
+  "ref_bbox": [
+   359.19,
+   0,
+   280.81,
+   480
+  ],
+  "bbox_list": [
+   [
+    359.19,
+    0,
+    280.81,
+    480
+   ],
+   [
+    0,
+    0,
+    378.61,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000358083.jpg",
+  "phrase": "cat on toliet not reflection",
+  "ref_bbox": [
+   0,
+   0,
+   367.08,
+   522
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    367.08,
+    522
+   ],
+   [
+    295.24,
+    0,
+    344.76,
+    522
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000433366.jpg",
+  "phrase": "the cat not using the bed",
+  "ref_bbox": [
+   0,
+   0,
+   261.01,
+   332
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    261.01,
+    332
+   ],
+   [
+    253.29,
+    4.1299999999999955,
+    246.71,
+    327.87
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000363488.jpg",
+  "phrase": "the giraffe who is standing tall and looking forward , not eating",
+  "ref_bbox": [
+   364.4,
+   0,
+   275.6,
+   427
+  ],
+  "bbox_list": [
+   [
+    364.4,
+    0,
+    275.6,
+    427
+   ],
+   [
+    38.47999999999999,
+    0,
+    383.69999999999993,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000100253.jpg",
+  "phrase": "an elephant at the front end of a line of elephants next to an elephant with no rider",
+  "ref_bbox": [
+   0,
+   0,
+   361.35,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    361.35,
+    480
+   ],
+   [
+    295.26,
+    23.370000000000005,
+    311.25,
+    456.63
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000287651.jpg",
+  "phrase": "a giraffe whose head is not visible",
+  "ref_bbox": [
+   0,
+   0,
+   270.38,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    270.38,
+    480
+   ],
+   [
+    182.57,
+    0,
+    457.43,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000292271.jpg",
+  "phrase": "the zebra eating grass on the right that is not next to any animals",
+  "ref_bbox": [
+   263.19,
+   21.579999999999984,
+   376.81,
+   458.42
+  ],
+  "bbox_list": [
+   [
+    263.19,
+    21.579999999999984,
+    376.81,
+    458.42
+   ],
+   [
+    0,
+    1.920000000000016,
+    430.16,
+    478.08
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000497103.jpg",
+  "phrase": "cat not sleeping",
+  "ref_bbox": [
+   0,
+   0,
+   415,
+   277.92
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    415,
+    277.92
+   ],
+   [
+    0,
+    237.60999999999999,
+    415,
+    262.39
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000184914.jpg",
+  "phrase": "giraffe not interested in the people nearby",
+  "ref_bbox": [
+   0,
+   0,
+   252.24,
+   309.54999999999995
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    252.24,
+    309.54999999999995
+   ],
+   [
+    194.26,
+    0,
+    305.74,
+    375
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000568788.jpg",
+  "phrase": "a dog without a collar eating",
+  "ref_bbox": [
+   286.25,
+   0,
+   353.75,
+   459.5
+  ],
+  "bbox_list": [
+   [
+    286.25,
+    0,
+    353.75,
+    459.5
+   ],
+   [
+    0,
+    0,
+    338.77,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000118780.jpg",
+  "phrase": "the cow whose face is not visible",
+  "ref_bbox": [
+   458.81,
+   0,
+   181.19,
+   480
+  ],
+  "bbox_list": [
+   [
+    458.81,
+    0,
+    181.19,
+    480
+   ],
+   [
+    0,
+    0,
+    462.45,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000306837.jpg",
+  "phrase": "zebra standing on the left corner without eating grass",
+  "ref_bbox": [
+   0,
+   0,
+   409.94,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    409.94,
+    480
+   ],
+   [
+    292.08,
+    0,
+    347.92,
+    216.65
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000306837.jpg",
+  "phrase": "zebra whose head is not facing down",
+  "ref_bbox": [
+   0,
+   0,
+   409.94,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    409.94,
+    480
+   ],
+   [
+    292.08,
+    0,
+    347.92,
+    216.65
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000576128.jpg",
+  "phrase": "an elephant that is not in the water",
+  "ref_bbox": [
+   419.03999999999996,
+   0,
+   220.96000000000004,
+   480
+  ],
+  "bbox_list": [
+   [
+    419.03999999999996,
+    0,
+    220.96000000000004,
+    480
+   ],
+   [
+    0,
+    0,
+    426.07,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000329993.jpg",
+  "phrase": "a blurry bird that is not fully visible",
+  "ref_bbox": [
+   397.40000000000003,
+   0,
+   242.59999999999997,
+   427
+  ],
+  "bbox_list": [
+   [
+    397.40000000000003,
+    0,
+    242.59999999999997,
+    427
+   ],
+   [
+    0,
+    0,
+    513.38,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000329993.jpg",
+  "phrase": "a blurry bird that is not fully visible",
+  "ref_bbox": [
+   397.40000000000003,
+   0,
+   242.59999999999997,
+   427
+  ],
+  "bbox_list": [
+   [
+    397.40000000000003,
+    0,
+    242.59999999999997,
+    427
+   ],
+   [
+    0,
+    0,
+    513.38,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000235646.jpg",
+  "phrase": "the giraffe whose head is not visible",
+  "ref_bbox": [
+   230.04999999999998,
+   0,
+   269.95000000000005,
+   260.87
+  ],
+  "bbox_list": [
+   [
+    230.04999999999998,
+    0,
+    269.95000000000005,
+    260.87
+   ],
+   [
+    11.230000000000018,
+    237.17000000000002,
+    488.77,
+    137.82999999999998
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000286083.jpg",
+  "phrase": "the side of a cow , including its ear but not its face , standing next to another cow",
+  "ref_bbox": [
+   0,
+   0,
+   128.44,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    128.44,
+    480
+   ],
+   [
+    116.39,
+    0,
+    523.61,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000286793.jpg",
+  "phrase": "the horse that is not eating the grass",
+  "ref_bbox": [
+   0,
+   11.410000000000025,
+   319.99,
+   399.50999999999993
+  ],
+  "bbox_list": [
+   [
+    0,
+    11.410000000000025,
+    319.99,
+    399.50999999999993
+   ],
+   [
+    312.77,
+    0,
+    327.23,
+    437.68
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000286793.jpg",
+  "phrase": "the horse that is not currently grazing",
+  "ref_bbox": [
+   0,
+   11.410000000000025,
+   319.99,
+   399.50999999999993
+  ],
+  "bbox_list": [
+   [
+    0,
+    11.410000000000025,
+    319.99,
+    399.50999999999993
+   ],
+   [
+    312.77,
+    0,
+    327.23,
+    437.68
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000371406.jpg",
+  "phrase": "the last cow which is not heading his head out",
+  "ref_bbox": [
+   365.6,
+   0,
+   274.4,
+   427
+  ],
+  "bbox_list": [
+   [
+    365.6,
+    0,
+    274.4,
+    427
+   ],
+   [
+    0,
+    0,
+    502.8,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000562745.jpg",
+  "phrase": "the giraffe whose body is not visible",
+  "ref_bbox": [
+   432.18,
+   0,
+   207.82,
+   349.15
+  ],
+  "bbox_list": [
+   [
+    432.18,
+    0,
+    207.82,
+    349.15
+   ],
+   [
+    0,
+    0,
+    524.5,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000494285.jpg",
+  "phrase": "the cat , not the reflection of the cat",
+  "ref_bbox": [
+   279.36,
+   0,
+   360.64,
+   428
+  ],
+  "bbox_list": [
+   [
+    279.36,
+    0,
+    360.64,
+    428
+   ],
+   [
+    0,
+    0,
+    407.75,
+    346.01
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000494285.jpg",
+  "phrase": "cat thats not in mirror",
+  "ref_bbox": [
+   279.36,
+   0,
+   360.64,
+   428
+  ],
+  "bbox_list": [
+   [
+    279.36,
+    0,
+    360.64,
+    428
+   ],
+   [
+    0,
+    0,
+    407.75,
+    346.01
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000244300.jpg",
+  "phrase": "the cow not facing the camera",
+  "ref_bbox": [
+   342.2,
+   0,
+   297.8,
+   278.22
+  ],
+  "bbox_list": [
+   [
+    342.2,
+    0,
+    297.8,
+    278.22
+   ],
+   [
+    0,
+    0,
+    345.17,
+    360
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000387933.jpg",
+  "phrase": "the real dog , not the reflection",
+  "ref_bbox": [
+   0,
+   0,
+   237.19,
+   344
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    237.19,
+    344
+   ],
+   [
+    192.81,
+    0,
+    307.19,
+    344
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000150360.jpg",
+  "phrase": "the zebra that is standing on grass not drinking or eating",
+  "ref_bbox": [
+   275.21,
+   0,
+   364.79,
+   480
+  ],
+  "bbox_list": [
+   [
+    275.21,
+    0,
+    364.79,
+    480
+   ],
+   [
+    0,
+    0,
+    338.28,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000344724.jpg",
+  "phrase": "the top of a brown horse with no mane",
+  "ref_bbox": [
+   242.47,
+   110.99000000000001,
+   397.53,
+   286.01
+  ],
+  "bbox_list": [
+   [
+    242.47,
+    110.99000000000001,
+    397.53,
+    286.01
+   ],
+   [
+    0,
+    0,
+    281.74,
+    397
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000215315.jpg",
+  "phrase": "the rear two legs of an elephant without the tail showing",
+  "ref_bbox": [
+   0,
+   0,
+   221.92,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    221.92,
+    480
+   ],
+   [
+    110.96,
+    0,
+    529.04,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000498922.jpg",
+  "phrase": "a brown cow with no spots",
+  "ref_bbox": [
+   304.02,
+   0,
+   335.98,
+   388
+  ],
+  "bbox_list": [
+   [
+    304.02,
+    0,
+    335.98,
+    388
+   ],
+   [
+    0,
+    0,
+    385.38,
+    388
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000020355.jpg",
+  "phrase": "elephant not on a leash",
+  "ref_bbox": [
+   171.36,
+   0,
+   468.64,
+   426
+  ],
+  "bbox_list": [
+   [
+    171.36,
+    0,
+    468.64,
+    426
+   ],
+   [
+    0,
+    0,
+    316.88,
+    426
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000438200.jpg",
+  "phrase": "a sheep without a red marking straggles along at the back of his flock",
+  "ref_bbox": [
+   367.48,
+   91.16000000000003,
+   272.52,
+   386.66999999999996
+  ],
+  "bbox_list": [
+   [
+    367.48,
+    91.16000000000003,
+    272.52,
+    386.66999999999996
+   ],
+   [
+    0,
+    96.85999999999999,
+    395.56,
+    383.14
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000288852.jpg",
+  "phrase": "the smaller elephant that does not have anyone riding in the basket",
+  "ref_bbox": [
+   271.55,
+   88.31,
+   368.45,
+   338.69
+  ],
+  "bbox_list": [
+   [
+    271.55,
+    88.31,
+    368.45,
+    338.69
+   ],
+   [
+    0,
+    0,
+    278.08,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000106051.jpg",
+  "phrase": "a brown horse without a bridle",
+  "ref_bbox": [
+   0,
+   61.019999999999996,
+   409.28,
+   321.63
+  ],
+  "bbox_list": [
+   [
+    0,
+    61.019999999999996,
+    409.28,
+    321.63
+   ],
+   [
+    268.53999999999996,
+    62.59,
+    371.46000000000004,
+    364.40999999999997
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000231381.jpg",
+  "phrase": "bear not facing camera",
+  "ref_bbox": [
+   364.05999999999995,
+   24.010000000000005,
+   275.94000000000005,
+   372.69000000000005
+  ],
+  "bbox_list": [
+   [
+    364.05999999999995,
+    24.010000000000005,
+    275.94000000000005,
+    372.69000000000005
+   ],
+   [
+    0,
+    0,
+    321.07000000000005,
+    417.96000000000004
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000160968.jpg",
+  "phrase": "a horse whose head is not visible",
+  "ref_bbox": [
+   355.35,
+   0,
+   284.65,
+   474
+  ],
+  "bbox_list": [
+   [
+    355.35,
+    0,
+    284.65,
+    474
+   ],
+   [
+    0,
+    0,
+    485.72,
+    474
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000083005.jpg",
+  "phrase": "a horse without a rideer",
+  "ref_bbox": [
+   0,
+   0,
+   346.4,
+   427
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    346.4,
+    427
+   ],
+   [
+    254.91000000000003,
+    0,
+    385.09,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000370986.jpg",
+  "phrase": "the elephant with both feet on the ground and not in the water",
+  "ref_bbox": [
+   0,
+   0,
+   360.2,
+   450
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    360.2,
+    450
+   ],
+   [
+    263.49,
+    43.53,
+    376.51,
+    406.47
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000546261.jpg",
+  "phrase": "a black dog with it ' s head not touching the person ' s shoulder",
+  "ref_bbox": [
+   0,
+   0,
+   392,
+   424.0
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    392,
+    424.0
+   ],
+   [
+    0,
+    315.47,
+    392,
+    324.53
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000182454.jpg",
+  "phrase": "a horse behind the fence not being ridden",
+  "ref_bbox": [
+   0,
+   197.71,
+   341.87,
+   430.74
+  ],
+  "bbox_list": [
+   [
+    0,
+    197.71,
+    341.87,
+    430.74
+   ],
+   [
+    228.86,
+    0,
+    411.14,
+    640
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000269462.jpg",
+  "phrase": "the horse without white front legs",
+  "ref_bbox": [
+   248.09,
+   52.21000000000001,
+   238.48,
+   416.54999999999995
+  ],
+  "bbox_list": [
+   [
+    248.09,
+    52.21000000000001,
+    238.48,
+    416.54999999999995
+   ],
+   [
+    43.150000000000006,
+    33.110000000000014,
+    209.64,
+    446.89
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000493570.jpg",
+  "phrase": "the horse on the left who is not getting sprayed by water",
+  "ref_bbox": [
+   0,
+   57.97,
+   266.76,
+   369.03
+  ],
+  "bbox_list": [
+   [
+    0,
+    57.97,
+    266.76,
+    369.03
+   ],
+   [
+    161.88,
+    0,
+    478.12,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000276666.jpg",
+  "phrase": "a giraffe with tan spots that is not trying to eat anything",
+  "ref_bbox": [
+   0,
+   0,
+   280.45,
+   480
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    280.45,
+    480
+   ],
+   [
+    234.37,
+    0,
+    405.63,
+    480
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000127214.jpg",
+  "phrase": "the elephant with no tusks whose face is seen",
+  "ref_bbox": [
+   0,
+   0,
+   326.88,
+   640
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    326.88,
+    640
+   ],
+   [
+    275.61,
+    81.58999999999997,
+    151.39,
+    523.5
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000069777.jpg",
+  "phrase": "a sheep amidst 4 sheep that is not grazing , but has his head up",
+  "ref_bbox": [
+   431.48,
+   9.5,
+   208.51999999999998,
+   338.37
+  ],
+  "bbox_list": [
+   [
+    431.48,
+    9.5,
+    208.51999999999998,
+    338.37
+   ],
+   [
+    53.68000000000001,
+    66.07000000000002,
+    395.87,
+    413.92999999999995
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000051835.jpg",
+  "phrase": "an elephant with a broken tusk standing near two other elephants whose tusks are not broken",
+  "ref_bbox": [
+   369.56,
+   0,
+   270.44,
+   427
+  ],
+  "bbox_list": [
+   [
+    369.56,
+    0,
+    270.44,
+    427
+   ],
+   [
+    0,
+    0,
+    463.46,
+    427
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000011495.jpg",
+  "phrase": "the bird , not it ' s reflection",
+  "ref_bbox": [
+   2.75,
+   0,
+   571.5,
+   244.71
+  ],
+  "bbox_list": [
+   [
+    2.75,
+    0,
+    571.5,
+    244.71
+   ],
+   [
+    57.44,
+    236.51,
+    499.77000000000004,
+    190.49
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000099191.jpg",
+  "phrase": "a bird that does not have its beak open",
+  "ref_bbox": [
+   271.53,
+   0,
+   316.06000000000006,
+   428
+  ],
+  "bbox_list": [
+   [
+    271.53,
+    0,
+    316.06000000000006,
+    428
+   ],
+   [
+    19.330000000000013,
+    0,
+    310.79999999999995,
+    428
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000534347.jpg",
+  "phrase": "an orange cat that is not looking at the camera",
+  "ref_bbox": [
+   0,
+   0,
+   410.67,
+   425
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    410.67,
+    425
+   ],
+   [
+    258.45,
+    0,
+    381.55,
+    425
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000127729.jpg",
+  "phrase": "elephant which has no one holding it ' s tusks",
+  "ref_bbox": [
+   184.59,
+   0,
+   313.40999999999997,
+   640
+  ],
+  "bbox_list": [
+   [
+    184.59,
+    0,
+    313.40999999999997,
+    640
+   ],
+   [
+    0,
+    0,
+    320.72,
+    640
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000175781.jpg",
+  "phrase": "the bear that is not entirely in the picture",
+  "ref_bbox": [
+   354.0,
+   0,
+   286.0,
+   426
+  ],
+  "bbox_list": [
+   [
+    354.0,
+    0,
+    286.0,
+    426
+   ],
+   [
+    0,
+    0,
+    463.34,
+    426
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000231414.jpg",
+  "phrase": "a white dog that is not wearing a sweater",
+  "ref_bbox": [
+   0,
+   0,
+   227.0,
+   330
+  ],
+  "bbox_list": [
+   [
+    0,
+    0,
+    227.0,
+    330
+   ],
+   [
+    200.26000000000002,
+    0,
+    299.74,
+    330
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000431297.jpg",
+  "phrase": "the giraffe who ' s nose is not visible",
+  "ref_bbox": [
+   401.02,
+   0,
+   238.98000000000002,
+   425
+  ],
+  "bbox_list": [
+   [
+    401.02,
+    0,
+    238.98000000000002,
+    425
+   ],
+   [
+    0,
+    0,
+    481.69000000000005,
+    425
+   ]
+  ]
+ },
+ {
+  "image": "COCO_train2014_000000431297.jpg",
+  "phrase": "a giraffe head only , no body showing",
+  "ref_bbox": [
+   401.02,
+   0,
+   238.98000000000002,
+   425
+  ],
+  "bbox_list": [
+   [
+    401.02,
+    0,
+    238.98000000000002,
+    425
+   ],
+   [
+    0,
+    0,
+    481.69000000000005,
+    425
+   ]
+  ]
+ }
+]
